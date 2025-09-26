@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ku">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PESHANGAY TWANA</title>
+
+  <style>
+    :root{
+      --accent:#ff6f00;
+      --bg:#f7f7f9;
+      --card:#ffffff;
+      --muted:#666;
+      --maxw:1100px;
+      font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+
+    body{
+      margin:0; background:var(--bg); color:#111; -webkit-font-smoothing:antialiased;
+      line-height:1.45;
+    }
+    header{
+      background:linear-gradient(90deg, #1f2937, #111827);
+      color:white; padding:26px 16px;
+      box-shadow:0 2px 12px rgba(0,0,0,0.12);
+    }
+    .container{max-width:var(--maxw); margin:20px auto; padding:0 16px;}
+    .brand-row{display:flex; align-items:center; gap:16px;}
+    .logo{
+      width:72px; height:72px; border-radius:10px; background:linear-gradient(180deg,#ffb46b,#ff6f00);
+      display:flex; align-items:center; justify-content:center; font-weight:800; color:#111; font-size:18px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.12);
+    }
+    h1{margin:0; font-size:20px}
+    p.lead{margin:8px 0 0; color:#e6e6e6; font-size:13px}
+    .note{margin-top:10px; font-size:13px; color:var(--muted)}
+    main{margin-top:20px;}
+    .controls{display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-bottom:18px;}
+    select, button{
+      padding:10px 12px; border-radius:8px; border:1px solid #ddd; background:white; font-size:14px;
+    }
+    .grid{display:grid; grid-template-columns:1fr 360px; gap:18px;}
+    @media (max-width:900px){ .grid{grid-template-columns:1fr} }
+    .gallery{display:grid; grid-template-columns:repeat(2,1fr); gap:12px;}
+    @media (max-width:600px){ .gallery{grid-template-columns:repeat(1,1fr)} }
+    .card{background:var(--card); padding:12px; border-radius:10px; box-shadow:0 6px 18px rgba(15,15,15,0.06);}
+    .thumb{
+      height:140px; border-radius:8px; display:flex; align-items:center; justify-content:center;
+      background:linear-gradient(180deg,#f3f4f6,#e5e7eb); color:#444; font-weight:600; font-size:14px;
+    }
+    .meta{margin-top:8px; font-size:13px; color:var(--muted)}
+    .price-header{display:flex; align-items:center; justify-content:space-between; gap:8px;}
+    table{width:100%; border-collapse:collapse; margin-top:10px; font-size:14px;}
+    th, td{padding:10px 8px; text-align:left; border-bottom:1px solid #f1f1f1;}
+    th{background:transparent; color:#222; font-weight:700}
+    .part-name{font-weight:600}
+    .price{font-weight:700; white-space:nowrap}
+    .currency-toggle{display:flex; gap:6px; align-items:center;}
+    .small{font-size:13px; color:var(--muted)}
+    footer{margin:36px 0 80px; text-align:center; color:var(--muted); font-size:13px}
+    .badge{background:rgba(255,111,0,0.12); color:var(--accent); padding:6px 10px; border-radius:999px; font-weight:700; font-size:12px}
+
+    /* About section */
+    #about{
+text-align: right; margin:20px 0; padding:20px; border-radius:12px; box-shadow:0 4px 16px rgba(0,0,0,0.08); background:white;}
+    #about h2{margin-top:0; font-size:22px; color:#111;}
+    #about p{font-size:14px; color:#444; line-height:1.6;}
+    #about .about-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin-top:16px;}
+    #about .about-grid h3{margin:0 0 6px; font-size:16px; color:#111;}
+    #about .about-grid p{margin:0; font-size:14px; color:#555;}
+    #about a.btn{display:inline-block; margin-top:16px; padding:10px 14px; background:var(--accent); color:white; border-radius:8px; text-decoration:none;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand-row">
+        <div class="logo">PT</div>
+        <div>
+          <h1>PESHANGAY TWANA</h1>
+          <div>پێشاندانی پارچەکانی مۆبایل — تەنها بۆ سەیرکردن</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="card">
+    <h2>دەربارەی PESHANGAY TWANA</h2>
+    <p>
+پێشانگای توانا بۆ دابینکردنی هەموو پارچەکانی مۆبایل و بەشی 
+ئێکسسوارات 
+
+گشت پارچەکان گرەنتی فەرمی لەگەڵدایە
+    </p>
+    <div class="about-grid">
+      <div>
+    
+      </div>
+      <div>
+              <h3>ئامانج</h3>
+        <p>ئامانجمان پێشکەشکردنی زانیاری و نرخەکانە بە شیوەی ڕەسپۆنسڤ و بەکارھێنەر دوستانە.</p>
+      </div>
+      <div>
+        <h3>تیم</h3>
+        <p>تیمێکی پڕتوانا و خۆشەویست کە سەرپەرشتی پارچەکان و بەشی تسلیحات دەکات.</p>
+      </div>
+    </div>
+
+        <h3>پەیوەندی</h3>
+<p><b>ناونیشانی دوکان: اسواق زاگرۆس نهۆمی ژێرەوە &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+</b>
+
+<b> ژمارە مۆبایل:07500000000 </b>
+</p>hemaqadr1323@gmail.com:ئیمێل
+    <a href="#priceTable" class="btn">بەشی پارچەکان ببینە</a>
+  </section>
+
+  <main class="container">
+    <div class="card">
+      <h3>لیستی پارچەکان</h3>
+      <label>
+        BRAND<select id="brandSelect">
+          <option value="iphone">IPHONE</option>
+          <option value="samsung">SAMSUNG</option>
+          <option value="huawei">HUAWEI</option>
+          <option value="mi">MI</option>
+          <option value="infinix">REDMI</option>
+          <option value="infinix">POCO</option>
+          <option value="tecno">TECNO</option>
+          <option value="infinix">INFINIX</option>
+          <option value="infinix">ITEL</option>
+          <option value="infinix">VIVO</option>
+          <option value="infinix">OPPO</option>
+          <option value="infinix">REALMI</option>
+          <option value="infinix">IPAD</option>
+        </select>
+      </label>
+      <label>
+         <select id="modelSelect">
+         <option value="all">گشت مۆدێلەکان</option>
+        </select>
+      </label>
+
+      <table id="priceTable">
+        <thead>
+          <tr><th>مۆدێل</th><th>پارچە</th><th>IQD</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+<aside>
+  <div class="card">
+    <h3>لیستی گەرانی پارچە</h3>
+    <table id="priceSearchTable">
+      <thead>
+        <tr><th>پارچە</th><th>نرخ</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</aside>
+
+  <footer>© PESHANGAY TWANA</footer>
+
+  <script>
+    const data = {
+      iphone: [
+       {model:"iPhone X", part:" INCEL شاشە", price_iqd:14000},
+{model:"iPhone X", part:"HD+ شاشە", price_iqd:20000},
+{model:"iPhone X", part:"CIMINO شاشە", price_iqd:14000},
+        {model:"iPhone X", part:"پاتری", price_iqd:52500},
+        {model:"iPhone X", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone X", part:"کامیرا", price_usd:55, price_iqd:82500},
+
+        {model:"iPhone XS", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone XS", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone XS", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone XS", part:"کامیرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone XR", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone XR", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone XR", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone XR", part:"کامیرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone X MAX", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone X MAX", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone X MAX", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone X MAX", part:"کامیرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 11", part:"شاشەGX", price_usd:120, price_iqd:15000},
+        {model:"iPhone 11", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 11", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 11", part:"کامیرا", price_usd:9.50, price_iqd:82500},
+
+{model:"iPhone 11 PRO", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 11 PRO", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 11 PRO", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 11 PRO", part:"کامیرە", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 11 PRO MAX", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 11 PRO MAX", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 11 PRO MAX", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 11 PRO MAX", part:"کامیرە", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 12", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 12", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 12", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 12", part:"کامیرە", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 12 PRO", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 12 Pro", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 12 Pro ", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 12 Pro", part:"کامێرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 12 PRO MAX", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 12 Pro MAX", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 12 PRO MAX", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 12 PRO MAX", part:"کامێرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 13", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 13", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 13", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 13", part:"کامێرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 13 PRO MAX", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 13 PRO MAX", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 13 PRO MAX ", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 13 PRO MAX", part:"کامێرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 13 PRO", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 13 PRO", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 13 PRO", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 13 PRO", part:"کامێرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 14 PRO MAX", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 14 PRO MAX", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 14 PRO MAX ", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 14 PRO MAX", part:"کامێرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 14", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 14", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 14", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 14", part:"کامێرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 14 PRO", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 14 PRO", part:"پاتری", price_usd:35, price_iqd:52500},
+        {model:"iPhone 14 PRO", part:"سێلفی", price_usd:40, price_iqd:60000},
+        {model:"iPhone 14 PRO", part:"کامێرا", price_usd:55, price_iqd:82500},
+
+{model:"iPhone 15 PRO MAX", part:"شاشە", price_usd:120, price_iqd:180000},
+        {model:"iPhone 15 PRO MAX", part:"پاتری", price_iqd:52500},
+        {model:"iPhone 15 PRO MAX ", part:"سێلفی", price_iqd:60000},
+        {model:"iPhone 15 PRO MAX", part:"کامێرا", price_iqd:82500},
+
+{model:"iPhone 15 PRO", part:"شاشە", price_iqd:180000},
+        {model:"iPhone 15 PRO", part:"پاتری", price_iqd:52500},
+        {model:"iPhone 15 PRO", part:"سێلفی", price_iqd:60000},
+        {model:"iPhone 15 PRO", part:"کامێرا", price_iqd:82500},
+
+{model:"iPhone 15", part:"شاشە", price_iqd:180000},
+        {model:"iPhone 15", part:"پاتری", price_iqd:52500},
+        {model:"iPhone 15", part:"سێلفی", price_iqd:60000},
+        {model:"iPhone 15", part:"کامێرا", price_iqd:82500},
+
+{model:"iPhone 16 PRO MAX", part:"شاشە", price_iqd:180000},
+        {model:"iPhone 16 PRO MAX", part:"پاتری", price_iqd:52500},
+        {model:"iPhone 16 PRO MAX ", part:"سێلفی", price_iqd:60000},
+        {model:"iPhone 16 PRO MAX", part:"کامێرا", price_iqd:82500},
+
+//
+      ],
+      samsung: [
+        {model:"Galaxy S22", part:"شاشە", price_usd:100, price_iqd:150000},
+        {model:"Galaxy A52", part:"باتەری", price_usd:25, price_iqd:37500}
+      ],
+      huawei: [],
+      mi: [],
+      tecno: [],
+      infinix: []
+    };
+
+    const brandSelect = document.getElementById('brandSelect');
+    const modelSelect = document.getElementById('modelSelect');
+    const priceTableBody = document.querySelector('#priceTable tbody');
+
+    function populateModels(brand){
+      const models = [...new Set(data[brand].map(item=>item.model))];
+      modelSelect.innerHTML = '<option value="all">هەموو مۆدێلەکان</option>';
+      models.forEach(m=>{
+        const opt=document.createElement('option');
+        opt.value=m;
+        opt.textContent=m;
+        modelSelect.appendChild(opt);
+      });
+    }
+
+    function renderTable(){
+      const brand = brandSelect.value;
+      const model = modelSelect.value;
+      priceTableBody.innerHTML = '';
+      data[brand].forEach(item=>{
+        if(model==="all" || item.model===model){
+          const tr=document.createElement('tr');
+          tr.innerHTML=`
+            <td>${item.model}</td>
+            <td>${item.part}</td>
+            <td>${item.price_iqd} IQD</td>`;
+          priceTableBody.appendChild(tr);
+        }
+      });
+    }
+
+    brandSelect.addEventListener('change', ()=>{
+      populateModels(brandSelect.value);
+      renderTable();
+    });
+    modelSelect.addEventListener('change', renderTable);
+
+    populateModels('iphone');
+    renderTable();
+  </script>
+</body>
+</html>
